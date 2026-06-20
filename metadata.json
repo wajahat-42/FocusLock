@@ -1,0 +1,6 @@
+{
+  "name": "FocusLock",
+  "description": "An AI-powered digital wellness app designed to combat brain rot and restore deep focus. Features immersive focus locks, grayscale stimulation-killers, real-time physical & mindful tasks with AI-vision verification, offline Stoicism reading rooms, 6PM reflections, and personalized cognitive coaching.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
